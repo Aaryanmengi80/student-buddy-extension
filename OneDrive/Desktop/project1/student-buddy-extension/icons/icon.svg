@@ -1,0 +1,60 @@
+<!-- Student Buddy Extension Icons -->
+
+<!-- 
+These are placeholder icons created from SVG.
+For production, replace with actual PNG files of the appropriate sizes:
+- icon-16.png: 16x16 pixels
+- icon-48.png: 48x48 pixels
+- icon-128.png: 128x128 pixels
+
+To generate icons from this SVG:
+1. Open the SVG in a browser or editor
+2. Export as PNG at the desired resolution
+3. Replace the PNG files in the icons/ folder
+
+Icon Design: A book with a lightbulb (represents learning and ideas)
+-->
+
+<!-- Icon SVG (save as icon.svg for reference) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="64" fill="#667eea"/>
+  
+  <!-- Book shape -->
+  <g transform="translate(32, 40)">
+    <!-- Left page -->
+    <rect x="0" y="0" width="28" height="40" fill="#ffffff" rx="2"/>
+    <!-- Right page -->
+    <rect x="32" y="0" width="28" height="40" fill="#f0f0f0" rx="2"/>
+    <!-- Spine -->
+    <rect x="28" y="0" width="4" height="40" fill="#333"/>
+  </g>
+  
+  <!-- Lightbulb (top right) -->
+  <g transform="translate(65, 32)">
+    <!-- Bulb -->
+    <circle cx="0" cy="8" r="8" fill="#ffd700"/>
+    <!-- Filament -->
+    <path d="M -3 8 Q 0 5 3 8" stroke="#ffa500" stroke-width="1.5" fill="none"/>
+    <!-- Base -->
+    <rect x="-3" y="16" width="6" height="4" fill="#333"/>
+    <!-- Threads -->
+    <line x1="-2" y1="20" x2="-2" y2="24" stroke="#333" stroke-width="1"/>
+    <line x1="0" y1="20" x2="0" y2="24" stroke="#333" stroke-width="1"/>
+    <line x1="2" y1="20" x2="2" y2="24" stroke="#333" stroke-width="1"/>
+  </g>
+</svg>
+
+<!-- 
+Notes on icon creation:
+1. The design shows a book (learning) with a lightbulb (ideas/hints)
+2. Colors: Purple background (#667eea) matches the extension theme
+3. Simple, recognizable at small sizes (16px)
+4. Scalable vector format works well for all resolutions
+
+To convert SVG to PNG and base64:
+1. Save SVG to a file (icon.svg)
+2. Use an online converter: https://convertio.co/svg-png/
+3. Download PNG files for each size
+4. For quick testing, you can use a simple PNG tool
+-->

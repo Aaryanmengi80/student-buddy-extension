@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Buddy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1 class="title">📚 Student Buddy</h1>
+      <p class="subtitle">Your DSA Mentor</p>
+    </div>
+
+    <!-- Problem Title Display -->
+    <div class="problem-section">
+      <h2 class="problem-title" id="problemTitle">
+        Loading problem...
+      </h2>
+      <p class="problem-subtitle" id="problemSubtitle"></p>
+    </div>
+
+    <!-- Hint Display Area -->
+    <div class="hint-display" id="hintDisplay">
+      <p class="hint-placeholder">Click a button to get started!</p>
+    </div>
+
+    <!-- Control Buttons Section -->
+    <div class="buttons-section">
+      <button class="btn btn-hint-1" id="hint1Btn" title="Get a conceptual hint to start">
+        💡 Hint 1
+      </button>
+      <button class="btn btn-hint-2" id="hint2Btn" title="Get a deeper hint">
+        💡💡 Hint 2
+      </button>
+      <button class="btn btn-hint-final" id="hintFinalBtn" title="Final hint (may include code if enabled)">
+        🚀 Final Hint
+      </button>
+    </div>
+
+    <!-- Settings / Toggle Section -->
+    <div class="settings-section">
+      <label class="toggle-label">
+        <input type="checkbox" id="allowCodeToggle" class="toggle-checkbox">
+        <span class="toggle-text">Request Code in Final Hint</span>
+      </label>
+      <p class="toggle-description">
+        When enabled, the Final Hint may include code snippets.
+      </p>
+    </div>
+
+    <!-- Footer / Stats -->
+    <div class="footer-section">
+      <p class="stats-text">
+        Hints used: <span id="hintsUsed">0</span> | 
+        Problem ID: <span id="problemId">-</span>
+      </p>
+      <p class="footer-note">
+        💡 Tips: Read hints carefully, try before asking for the next level!
+      </p>
+    </div>
+
+    <!-- Loading Indicator (hidden by default) -->
+    <div class="loading-indicator" id="loadingIndicator">
+      <div class="spinner"></div>
+      <p>Generating hint...</p>
+    </div>
+
+    <!-- Error Message (hidden by default) -->
+    <div class="error-message" id="errorMessage" style="display: none;">
+      <p id="errorText"></p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="api.js"></script>
+  <script src="prompts.js"></script>
+  <script src="utils.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

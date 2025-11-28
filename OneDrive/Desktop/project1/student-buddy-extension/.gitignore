@@ -1,0 +1,80 @@
+# ============================================
+# STUDENT BUDDY EXTENSION - GIT IGNORE
+# ============================================
+
+# CRITICAL: Never commit API keys or secrets!
+# DO NOT COMMIT THESE FILES!
+.env
+.env.local
+.env.*.local
+config.js
+keys.json
+api-keys/
+secrets/
+
+# API key patterns - double protection
+*.key
+*.pem
+*.secret
+*_KEY
+*_SECRET
+*_TOKEN
+
+# Node modules (if using npm)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+dist/
+build/
+*.zip
+*.tar.gz
+*.crx
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+~*
+.tmp/
+
+# IDE settings (local)
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.log
+
+# Test coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Cache
+.cache/
+*.cache
+.eslintcache
+
+# Chrome extension build artifacts
+*.pem
+*.crx

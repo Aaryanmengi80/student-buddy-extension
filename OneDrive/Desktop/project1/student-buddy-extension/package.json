@@ -1,0 +1,41 @@
+{
+  "name": "student-buddy-extension",
+  "version": "1.0.0",
+  "description": "Your personal DSA mentor on LeetCode, GFG, and CodeStudio - Get hints without spoilers!",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "chrome-extension",
+    "dsa",
+    "algorithms",
+    "data-structures",
+    "leetcode",
+    "geeksforgeeks",
+    "coding-ninjas",
+    "mentor",
+    "ai",
+    "openai",
+    "gemini"
+  ],
+  "scripts": {
+    "zip": "powershell -Command \"Compress-Archive -Path 'student-buddy-extension' -DestinationPath 'student-buddy-extension.zip' -Force\"",
+    "zip:unix": "zip -r student-buddy-extension.zip . -x '*.git*' '.gitignore' 'node_modules/*' '*.env*' 'config.js'",
+    "test": "echo 'Load extension in Chrome and test manually. See TESTING.md for procedures.'",
+    "clean": "rm -rf *.zip && echo 'Cleaned up zip files'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/student-buddy-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/student-buddy-extension/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/student-buddy-extension#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "manifest_version": 3
+}
